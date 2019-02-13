@@ -1,3 +1,5 @@
+## Requisitos funcionales
+
 La aplicación en Ionic debe ser totalmente funcional y debe estar lo suficientemente probada como para no contener errores.
 
 A continuación se especifican los requisitos mínimos que debe incluir la aplicación:
@@ -10,3 +12,7 @@ A continuación se especifican los requisitos mínimos que debe incluir la aplic
 * Estilos propios.
 * Almacenamiento de datos de manera local (no quita que se puedan utilizar datos en la nube).
 * Ventana/s modal/es.
+
+## Aplicación instalable
+
+La aplicación debe
