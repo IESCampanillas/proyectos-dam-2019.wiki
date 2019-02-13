@@ -1,4 +1,5 @@
-<a href="https://angular.io/" target="_blank"><img src="img/angularlogo.png" with="240px"></a>
+<a href="https://angular.io/" target="_blank"><img src="https://raw.githubusercontent.com/LuisJoseSanchez/ionic/master/img/angularlogo.png" with="240px"></a>
+<a href="https://ionicframework.com/" target="_blank"><img src="https://raw.githubusercontent.com/LuisJoseSanchez/ionic/master/img/ioniclogo2.png" width="320px"></a>
 
 ## Requisitos funcionales
 
