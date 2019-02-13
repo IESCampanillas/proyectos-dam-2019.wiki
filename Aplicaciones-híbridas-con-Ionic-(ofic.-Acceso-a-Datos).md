@@ -1,3 +1,5 @@
+<a href="https://angular.io/" target="_blank"><img src="img/angularlogo.png" with="240px"></a>
+
 ## Requisitos funcionales
 
 La aplicación en Ionic debe ser totalmente funcional y debe estar lo suficientemente probada como para no contener errores.
