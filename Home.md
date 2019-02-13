@@ -6,3 +6,4 @@
 * Se valorará positivamente la claridad, estructuración, eficiencia y comentarios del código.
 * La documentación adicional se puede aportar en un fichero pdf y/o se puede incluir en la wiki del propio repositorio. En este último caso, se debe indicar un enlace a la Wiki desde el fichero README.md
 * El proyecto debe tener una parte para dispositivos móviles que se puede hacer con **Android nativo** o mediante una aplicación híbrida con **Ionic**.
+* El proyecto también debe tener una parte para escritorio (por ej. la parte de administración).
