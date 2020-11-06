@@ -21,4 +21,4 @@ La persistencia se puede realizar mediante una base de datos como Firebase; si s
 
 ## Aplicación instalable
 
-La aplicación debe estar compilada para ser instalada en un dispositivo Android. Se debe incluir el fichero **apk** en el repositorio.
+La aplicación debe estar compilada para ser instalada en un dispositivo Android. Se debe incluir **obligatoriamente** el fichero **apk** en el repositorio.
